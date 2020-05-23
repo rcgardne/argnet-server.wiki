@@ -19,7 +19,7 @@ We hope to more closely approximate reasonable decision-making with the aid of [
 
 ## Quick Links
 * For a more detailed overview of the philosophy underpinning this project, please visit the [Overview](https://github.com/rcgardne/argnet-server/wiki/Overview) page.
-* For a collection of articles and resources concerning the mathematical, historical, or philosophical context for an argumentation framework, visit the general resources page.
+* For a collection of articles and resources concerning the mathematical, historical, or philosophical context for an argumentation framework, visit the [General Resources](https://github.com/rcgardne/argnet-server/wiki/General-Resources) page.
 * As we add articles and resources to the general resources page, we try to summarize them in a helpful and more accessible way in the knowledge compendium (i.e. tl;dr).
 * For developer resources and info visit the developer resources page.
 * For a collection of similar or related projects, see the similar projects page.
