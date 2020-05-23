@@ -64,7 +64,7 @@ Publishing and journalism may refer to the production and distribution of inform
 
 Journalistic distribution is faced with a number of challenges, including perverse incentive structures in the journalistic market, malfeasance, and bias.
 
-# Core Causes
+# Core Problems
 
 The human brain possesses a unique capacity for abstract thought, planning, and reason. However, it's not clear that those functions exist to serve a lofty goal like discovering objective truths. In addition to intelligence, humans are saliently suited for group cooperation. Our cooperative tribalistic nature, on the one hand, allows us to unify our efforts to effectively compete against other species. On the other hand, that unity often manifests pathologically, in the brutalization, subjugation, or extermination of other humans, both within and without our "tribe". Under such circumstances, it's plausible that we developed the capacity for planning, reason, and communication in order to persuade others, and defend our reputation in the tribe, rather than telling the truth. Ironically, our tribalistic nature, which may have developed contemporaneously with the cognitive tools required for reason, clear communication, and truth, may also be responsible for why we so often utilize these tools to preempt reason, obscure communication, and lie.
 
