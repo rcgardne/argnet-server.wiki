@@ -4,3 +4,8 @@
 * https://www.kialo.com/, https://www.kialo-edu.com/
 * https://heterodoxacademy.org/
 * https://www.mind-mapping.org/index.php?title=Main_Page
+* https://arg-tech.org/
+* https://en.wikipedia.org/wiki/Araucaria_(software)
+* https://www.mindmup.com/tutorials/argument-visualization.html
+* http://www.argunet.org/
+* http://www.argumentinterchange.org/home
