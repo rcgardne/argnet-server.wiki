@@ -10,7 +10,7 @@ Richard P. Feynman
 
 ## Mission Statement
 
-The mission of ArgNet is to empower humanity in the pursuit of objective Truth by providing tools for careful, logical, open, free, unrestricted, and [diverse](https://heterodoxacademy.org/) argument.
+The mission of ArgNet is to empower humanity in the pursuit of objective truth and ethical consistency by providing tools for careful, logical, open, free, unrestricted, and [diverse](https://heterodoxacademy.org/) argument.
 
 We value viewpoint diversity, constructive disagreement, intellectual humility, intellectual curiosity, and perspective-taking.
 
