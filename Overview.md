@@ -1,0 +1,15 @@
+# Context
+
+In the late 17th century [Gottfried Leibniz](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz), a mathematical prodigy, dreamed of enlightenment, rooted in virtue and informed by reason. Among his many musings, he proposed two mechanisms that might encourage the betterment of humanity:
+
+* His [Characteristica Universalis](https://en.wikipedia.org/wiki/Characteristica_universalis) - a universal language or semantic, upon which one could perform calculations, and which would expose unreasonable thinking.
+* His [Calculus Ratiocinator](https://en.wikipedia.org/wiki/Calculus_ratiocinator) - a (set of) Procedure(s) whereby reason is calculated from the Characteristica Universalis.
+
+Leibniz made serious attempts during his life to implement something like the aforementioned tools, but to little avail. Approximately 200 years later, in the latter part of the 19th century and early part of the 20th, a mathematical reformation concerning notation, formalization, and semantic was underway, involving such giants as [Gottlob Frege](https://en.wikipedia.org/wiki/Gottlob_Frege) who wrote [Begriffsschrift](https://en.wikipedia.org/wiki/Begriffsschrift), meaning "concept script/notation" (i.e. Characterisitca Universalis). Others like [Georg Cantor](https://en.wikipedia.org/wiki/Georg_Cantor), [Giuseppe Peano](https://en.wikipedia.org/wiki/Giuseppe_Peano), and [Bertrand Russell](https://en.wikipedia.org/wiki/Bertrand_Russell) further formalized and improved logical notation. Shortly thereafter (or contemporaneously), the first serious computational machines were created based on these logical semantics and the incalculable contributions of [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace), [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper), [Charles Babbage](https://en.wikipedia.org/wiki/Charles_Babbage), [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing), and many others, and can be considered a calculus ratiocinator.
+
+But tools as these are not alone sufficient to induce reason in human beings. They must be widely understood, used, and encouraged to be of benefit. This project aims to encourage more wide-spread understanding and use of logical and reasoned argumentation for decision-making, at any level and any scale. Of course, communities and organizations exist already with the goal of generating and sharing knowledge and insight. Yet, an examination of our modern world reveals a great deal of successful demagoguery and misinformation. The irony of our so-called information age is that it's increasingly easier to be informed but increasingly difficult to gain meaningful and accurate insight from all the data. Aware that comprehensive treatment of the following subjects is futile, we recklessly proceed to briefly discuss
+
+* existing mechanisms for approximating truth, reason, and insight
+* shortcomings of those mechanisms
+* presumed causes for those shortcomings, and finally
+* proposals for overcoming those shortcomings
